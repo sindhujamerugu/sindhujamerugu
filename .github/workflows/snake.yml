@@ -18,8 +18,9 @@ jobs:
         with:
           github_user_name: sindhujamerugu
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+           outputs: |
+  dist/github-contribution-grid-snake.svg
+  dist/github-contribution-grid-snake-dark.svg?palette=github
 
       - name: Publish Snake
         uses: crazy-max/ghaction-github-pages@v4
