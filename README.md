@@ -25,7 +25,7 @@ Open to collaborating on innovative projects and open-source contributions.
 
 <!-- GitHub Contribution Snake -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/sindhujamerugu/sindhujamerugu/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/sindhujamerugu/sindhujamerugu/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
 </div>
 
 <!-- GitHub Statistics -->
