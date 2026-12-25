@@ -42,15 +42,24 @@ Open to collaborating on innovative projects and open-source contributions.
 
 </div>
 
+
 <!-- Top Contributed Repositories -->
 <h2 align="center">Top Contributed Repositories</h2>
 
 <div align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=sindhujamerugu&limit=5&theme=radical&combine_all_yearly_contributions=true&hide_border=true" width="80%" />
+  <img
+    width="100%"
+    src="https://github-contributor-stats.vercel.app/api?username=sindhujamerugu&limit=5&theme=radical&combine_all_yearly_contributions=true"
+    alt="Top Contributed Repositories"
+  />
 </div>
 
 <!-- Profile Visitors -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=sindhujamerugu&label=Profile%20Views&color=ff69b4&style=flat" alt="Profile Views" />
+  <img
+    src="https://komarev.com/ghpvc/?username=sindhujamerugu&label=Profile%20Views&color=ff69b4&style=flat"
+    alt="Profile Views"
+  />
 </div>
+
 
