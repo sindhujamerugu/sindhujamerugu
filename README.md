@@ -33,11 +33,12 @@ Open to collaborating on innovative projects and open-source contributions.
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sindhujamerugu&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" />
 
-  <img width="49%" src="https://streak-stats.demolab.com/?user=sindhujamerugu&theme=radical&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sindhujamerugu&show_icons=true&theme=radical&hide_border=true&cache_seconds=1800" />
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sindhujamerugu&layout=compact&theme=radical&hide_border=true&langs_count=8" />
+<img width="49%" src="https://streak-stats.demolab.com/?user=sindhujamerugu&theme=radical&hide_border=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sindhujamerugu&layout=compact&theme=radical&hide_border=true&langs_count=8" />
 
 </div>
 
